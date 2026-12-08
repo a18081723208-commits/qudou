@@ -1,0 +1,5 @@
+# Server runtime: Python 3.10+; NVIDIA GPU with CUDA-enabled PyTorch.
+# Install the PyTorch CUDA build matching the server driver via pytorch.org.
+torch>=2.2,<3
+numpy>=1.24,<3
+Pillow>=10,<13
